@@ -1,261 +1,326 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <title>Abhishek Mohite | Portfolio</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <title>Abhishek Mohite · Full Stack Developer</title>
+    <!-- Tailwind via CDN + custom layer -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide icons (lightweight, same set) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- custom styles (glass, gradient, keyframes, etc) -->
     <link rel="stylesheet" href="style.css">
-
-    <link rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
-<body class="light">
 
-<!-- NAVBAR -->
-<header class="navbar">
-    <div class="logo">HEY, I'M ABHISHEK MOHITE</div>
+<body class="antialiased selection:bg-accent selection:text-bg-dark">
 
-    <ul class="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#skills">Skills</a></li>
-    </ul>
-
-    <button class="theme-btn" id="themeBtn" onclick="toggleTheme()">
-    
-</button>
-
-</header>
-
-<!-- HERO -->
-<section class="hero-pattern hero" id="home">
-    <div class="hero-left fade-in">
-        <h1>Welcome<span>..</span></h1>
-       
-        <div class="hero-icons">
-    <!-- GitHub -->
-    <a href="https://github.com/AbhishekMohite21" target="_blank" aria-label="GitHub">
-        <i class="fa-brands fa-github"></i>
-    </a>
-
-    <!-- LinkedIn -->
-    <a href="https://www.linkedin.com/in/abhishek-rajendra-mohite-412a65258/" target="_blank" aria-label="LinkedIn">
-        <i class="fa-brands fa-linkedin"></i>
-    </a>
-
-    <!-- Email -->
-    <a href="abhishekmohite4331@gmail.com" aria-label="Email">
-        <i class="fa-solid fa-envelope"></i>
-    </a>
-
-    <!-- Resume (optional) -->
-    <a href="https://drive.google.com/file/d/1H07Fkd965QUSPzIX9bc61BwzpZvMe11-/view?usp=drive_link" target="_blank" aria-label="Resume">
-        <i class="fa-solid fa-file-lines"></i>
-    </a>
-</div>
-
-
-    </div>
-
-    <div class="hero-right">
-        <div class="image-box" id="draggable">
-            <img src="Abhishek Rajendra Mo..._imresizer.jpg" alt="Abhishek Mohite">
+    <!-- fixed navbar -->
+    <nav id="navbar"
+        class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 px-6 md:px-10 xl:px-16 2xl:px-24 py-4 bg-transparent">
+        <div class="max-w-screen-2xl mx-auto flex justify-between items-center">
+            <div class="text-2xl font-bold tracking-tighter opacity-0 animate-[fadeIn_0.6s_ease_forwards]"
+                style="animation: fadeIn 0.6s ease forwards;">AM<span class="text-[#00ff9d]">.</span></div>
+            <div class="hidden md:flex gap-8 text-sm font-medium text-white/70">
+                <a href="#about" class="hover:text-[#00ff9d] transition-colors relative group">About<span
+                        class="absolute -bottom-1 left-0 w-0 h-0.5 bg-[#00ff9d] transition-all group-hover:w-full"></span></a>
+                <a href="#skills" class="hover:text-[#00ff9d] transition-colors relative group">Skills<span
+                        class="absolute -bottom-1 left-0 w-0 h-0.5 bg-[#00ff9d] transition-all group-hover:w-full"></span></a>
+                <a href="#experience" class="hover:text-[#00ff9d] transition-colors relative group">Experience<span
+                        class="absolute -bottom-1 left-0 w-0 h-0.5 bg-[#00ff9d] transition-all group-hover:w-full"></span></a>
+                <a href="#projects" class="hover:text-[#00ff9d] transition-colors relative group">Projects<span
+                        class="absolute -bottom-1 left-0 w-0 h-0.5 bg-[#00ff9d] transition-all group-hover:w-full"></span></a>
+                <a href="#contact" class="hover:text-[#00ff9d] transition-colors relative group">Contact<span
+                        class="absolute -bottom-1 left-0 w-0 h-0.5 bg-[#00ff9d] transition-all group-hover:w-full"></span></a>
+            </div>
+            <a class="mail-link px-5 py-2 bg-white/5 border border-white/10 rounded-full text-sm font-medium hover:bg-[#00ff9d] hover:text-[#0a0a0f] hover:border-[#00ff9d] transition-all opacity-0 animate-[fadeIn_0.6s_ease_0.2s_forwards]"
+                style="animation: fadeIn 0.6s ease 0.2s forwards;">Hire Me</a>
         </div>
-    </div>
-</section>
+    </nav>
 
-<section class="about-section" id="about">
-    <h2>About Me</h2>
-    <p>
-        Hello, I’m Abhishek Mohite, a motivated Associate Software Engineer and Java Full Stack Developer with a strong foundation in building scalable and user-focused web applications. I have hands-on experience with Java, Spring Boot, Angular, SQL, HTML, CSS, and JavaScript, and I enjoy writing clean, efficient code while following industry best practices and modern development standards
-    </p>
-    <br>
-    <p>
-        Alongside my technical expertise, I bring strong problem-solving, communication, teamwork, and time-management skills, developed through internships and academic experience in collaborative environments. I am passionate about continuous learning and focused on growing as a Java Full Stack Developer, contributing to real-world solutions, and delivering reliable, high-quality software.
-    </p>
-    <br>
-    <p>
-        Feel free to explore my portfolio and connect with me...!
-    </p>
-</section>
+    <!-- HERO SECTION -->
+    <section class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+        <div class="blob-left"></div>
+        <div class="blob-right"></div>
 
-
-<!-- EXPERIENCE -->
-<section class="experience-section fade-in" id="experience">
-    <h2 class="experience-title">Experience</h2>
-
-    <div class="experience-container">
-
-        <!-- EXPERIENCE 1 -->
-
-        <div class="experience-card">
-            <div class="exp-header">
-                <h3>AI-ML Virtual Intern</h3>
-                <span>Apr 2024 – Jun 2024</span>
+        <div
+            class="max-w-screen-2xl mx-auto px-6 md:px-10 xl:px-16 2xl:px-24 grid md:grid-cols-2 gap-18 lg:gap-24 xl:gap-60 items-center relative z-10">
+            <!-- left col -->
+            <div class="fade-up in-view" style="opacity:1; transform:none;">
+                <!-- manually visible because hero should appear immediately -->
+                <div
+                    class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#00ff9d]/10 border border-[#00ff9d]/20 text-[#00ff9d] text-xs font-bold uppercase tracking-widest mb-6">
+                    <span class="relative flex h-2 w-2">
+                        <span
+                            class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#00ff9d] opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-[#00ff9d]"></span>
+                    </span>
+                    Available for Work
+                </div>
+                <h1 class="text-5xl md:text-8xl 2xl:text-9xl font-bold mb-6 tracking-tighter leading-tight">
+                    Abhishek <br />
+                    <span class="text-gradient">Mohite</span>
+                </h1>
+                <p class="text-lg md:text-xl text-white/60 mb-8 max-w-lg leading-relaxed">
+                    Computer Science Graduate & Aspiring Full Stack Java Developer.
+                    Passionate about building scalable web applications and solving complex backend challenges.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#projects"
+                        class="px-8 py-4 bg-[#00ff9d] text-[#0a0a0f] rounded-2xl font-bold hover:scale-105 transition-transform flex items-center gap-2">
+                        View Projects <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                    </a>
+                    <div class="flex gap-3">
+                        <a target="_blank"
+                            class="w-14 h-14 user-github glass rounded-2xl flex items-center justify-center hover:bg-[#00ff9d] hover:text-[#0a0a0f] hover:border-[#00ff9d] transition-all"><i
+                                data-lucide="github"></i></a>
+                        <a target="_blank"
+                            class="w-14 h-14 glass user-linkedin rounded-2xl flex items-center justify-center hover:bg-[#00ff9d] hover:text-[#0a0a0f] hover:border-[#00ff9d] transition-all"><i
+                                data-lucide="linkedin"></i></a>
+                        <a  class="mail-link w-14 h-14 glass rounded-2xl flex items-center justify-center hover:bg-[#00ff9d] hover:text-[#0a0a0f] hover:border-[#00ff9d] transition-all"><i
+                                data-lucide="mail"></i></a>
+                    </div>
+                </div>
             </div>
 
-            <div class="exp-org">
-                <i class="fa-solid fa-briefcase"></i>
-                <span>Edu-Skill Foundation</span>
-            </div>
-
-            <p class="exp-desc">Description:</p>
-            <ul>
-                <li>Worked on machine learning concepts and real-world use cases.</li>
-                <li>Gained practical exposure to ML workflows and data handling.</li>
-                <li>Applied ML techniques to improve understanding of AI systems.</li>
-            </ul>
-
-            <div class="exp-tech">
-                <span>Machine Learning</span>
-                <span>Python</span>
-                <span>Google Colab</span>
-            </div>
-        </div>
-
-        <!-- EXPERIENCE 2 -->
-        <div class="experience-card">
-            <div class="exp-header">
-                <h3>Data Science Virtual Intern</h3>
-                <span>Jan 2025 – Mar 2025</span>
-            </div>
-
-            <div class="exp-org">
-                <i class="fa-solid fa-briefcase"></i>
-                <span>Edu-Skill Foundation</span>
-            </div>
-
-            <p class="exp-desc">Description:</p>
-            <ul>
-                <li>Worked on data analysis and data science methodologies.</li>
-                <li>Learned data preprocessing, visualization, and insights generation.</li>
-                <li>Applied concepts directly to ongoing academic and project work.</li>
-            </ul>
-
-            <div class="exp-tech">
-                <span>Data Science</span>
-                <span>Python</span>
-                <span>Pandas</span>
-                <span>NumPy</span>
+            <!-- right col (profile image + floating stats) -->
+            <div class="relative block mt-12 md:mt-0 fade-scale in-view" style="opacity:1; transform:none;">
+                <div class="relative w-full 
+            max-w-[280px] 
+            md:max-w-[350px] 
+            lg:max-w-[420px] 
+            xl:max-w-[480px] 
+            2xl:max-w-[520px] 
+            mx-auto 
+            aspect-square 
+            rounded-[30px] md:rounded-[40px] 
+            overflow-hidden 
+            border-2 border-white/10">
+                    <img src="./Abhishek Mohite.png" alt="Developer Profile"
+                        class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700">
+                </div>
+                <!-- floating cards -->
+                <div class="float-slow absolute -top-6 -right-6 glass p-4 rounded-2xl z-20">
+                    <div class="flex items-center gap-3">
+                        <div
+                            class="w-10 h-10 bg-[#00ff9d]/20 rounded-xl flex items-center justify-center text-[#00ff9d]">
+                            <i data-lucide="code-2" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-white/40 font-bold uppercase">Experience</p>
+                            <p class="font-bold">Trainee</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="float-medium absolute -bottom-6 -left-6 glass p-4 rounded-2xl z-20">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-blue-500/20 rounded-xl flex items-center justify-center text-blue-400">
+                            <i data-lucide="award" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-white/40 font-bold uppercase">Certified</p>
+                            <p class="font-bold">AWS Practitioner</p>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
+    </section>
 
-    </div>
-</section>
-
-
-<!-- PORTFOLIO PROJECTS -->
-<section class="portfolio-section fade-in" id="projects">
-    <h2 class="portfolio-title">Projects</h2>
-
-    <div class="portfolio-grid">
-
-        <!-- PROJECT 1 -->
-
-
-        <div class="portfolio-card">
-            <img src="helpdesk.png" alt="HelpDesk for Website">
-
-            <h3>HelpDesk for Website</h3>
-            <p>
-                Developed a real-time HelpDesk system using HTML, CSS, JavaScript,
-                and SQL. Integrated an AI-based chatbot for automated query handling
-                and enabled real-time database updates to improve support efficiency.
-            </p>
-
-            <!-- TECH STACK -->
-            <div class="tech-stack">
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>JavaScript</span>
-                <span>SQL</span>
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-24 bg-[#111117]/30">
+        <div class="max-w-screen-2xl mx-auto px-6 md:px-10 xl:px-16 2xl:px-24">
+            <!-- heading -->
+            <div class="fade-up mb-12">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4 text-gradient inline-block">About Me</h2>
+                <p class="text-white/50 text-lg max-w-2xl">A glimpse into my journey and aspirations.</p>
+                <div class="h-1 w-20 bg-[#00ff9d] mt-4 rounded-full"></div>
             </div>
 
-            <!-- LINKS -->
-            <div class="project-links">
-                <a href="#" target="_blank">
-                    <i class="fa-brands fa-github"></i> Code
-                </a>
-                <a href="#" class="btn">Demo</a>
-            </div>
-        </div>
-        
-
-
-        <!-- PROJECT 2 -->
-        
-
-        <div class="portfolio-card">
-            <img src="bankmanagemet (1).jpg" alt="Bank Universe">
-
-            <h3>Bank Universe</h3>
-            <p>
-                Built a Core Java banking application using OOP principles.
-                Implemented features like account creation, deposits, withdrawals,
-                transaction history, and account management.
-            </p>
-
-            <!-- TECH STACK -->
-            <div class="tech-stack">
-                <span>Java</span>
-                <span>OOP</span>
-                <span>JDBC</span>
-            </div>
-
-            <!-- LINKS -->
-            <div class="project-links">
-                <a href="#" target="_blank">
-                    <i class="fa-brands fa-github"></i> Code
-                </a>
-                <a href="https://github.com/AbhishekMohite21/-Online-Bank-Management-System-.git" class="btn">Demo</a>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="md:col-span-2 space-y-6 text-lg text-white/70 leading-relaxed fade-up">
+                    <p>I am a motivated and detail-oriented Computer Engineering student with hands-on experience in
+                        building scalable web applications using Java, Spring Boot, React, and MySQL. I enjoy solving
+                        problems, writing clean code, and creating impactful software solutions.</p>
+                    <p>Currently, I am seeking an entry-level Full Stack Java Developer role where I can apply my
+                        skills, learn continuously, and contribute to building innovative software solutions. My
+                        technical toolkit includes modern backend frameworks and frontend libraries, allowing me to
+                        build end-to-end applications.</p>
+                    <div class="grid grid-cols-2 gap-4 pt-4">
+                        <div class="flex items-center gap-3"><i data-lucide="map-pin"
+                                class="text-[#00ff9d] w-5 h-5"></i><span class="text-sm user-location"></span>
+                        </div>
+                        <div class="flex items-center gap-3"><i data-lucide="graduation-cap"
+                                class="text-[#00ff9d] w-5 h-5"></i><span class="text-sm">B.Tech in CSE (2025)</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="space-y-4 fade-up delay-1">
+                    <div class="glass p-6 rounded-3xl">
+                        <h3 class="text-xl font-bold mb-4 flex items-center gap-2"><i data-lucide="user"
+                                class="text-[#00ff9d] w-5 h-5"></i> Personal Info</h3>
+                        <ul class="space-y-3 text-sm">
+                            <li class="flex justify-between border-b border-white/5 pb-2"><span
+                                    class="text-white/40">Name</span><span class="user-name"></span></li>
+                            <li class="flex justify-between border-b border-white/5 pb-2"><span
+                                    class="text-white/40">Email</span><span class="user-email"></span></li>
+                            <li class="flex justify-between border-b border-white/5 pb-2"><span
+                                    class="text-white/40">Phone</span><span class="user-mobile"></span></li>
+                            <li class="flex justify-between"><span class="text-white/40 ">Education</span><span class="user-education"></span></li>
+                        </ul>
+                    </div>
+                </div>
             </div>
         </div>
+    </section>
 
-       
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="py-24">
+        <div class="max-w-screen-2xl mx-auto px-6 md:px-10 xl:px-16 2xl:px-24">
+            <div class="fade-up mb-12">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4 text-gradient">Technical Arsenal</h2>
+                <p class="text-white/50 text-lg">The technologies I use to bring ideas to life.</p>
+                <div class="h-1 w-20 bg-[#00ff9d] mt-4 rounded-full"></div>
+            </div>
 
-    </div>
-</section>
-
-
-<!-- TECHNICAL SKILLS -->
-<section class="skills-section fade-in" id="skills">
-    <h2 class="skills-title">Technical Skills</h2>
-
-    <div class="skills-grid">
-        <div class="skill-card">C++</div>
-        <div class="skill-card">Java</div>
-        <div class="skill-card">SQL</div>
-        <div class="skill-card">Hibernate</div>
-
-        <div class="skill-card">HTML</div>
-        <div class="skill-card">CSS</div>
-        <div class="skill-card">JAVASCRIPT</div>
-        <div class="skill-card">ANGULAR</div>
-
-        <div class="skill-card">JSP</div>
-        <div class="skill-card">Spring Boot</div>
-        <div class="skill-card">AWS</div>
-        <div class="skill-card">Git / GitHub</div>
-    </div>
-</section>
-
-
-<!-- FOOTER -->
-<footer class="footer">
-    <div class="footer-content">
-        <p>© 2025 Abhishek Rajendra Mohite. All rights reserved.</p>
-
-        <div class="footer-contact">
-            <span><i class="fa-solid fa-phone"></i> +91 9021371522</span>
-            <span><i class="fa-solid fa-envelope"></i> abhishekmohite4331@gmail.com</span>
+            <div id="skills-container" class="grid grid-cols-2 md:grid-cols-4 gap-4"></div>
         </div>
-    </div>
-</footer>
+    </section>
 
+    <!-- EXPERIENCE SECTION -->
+    <section id="experience" class="py-24 bg-[#111117]/30">
+        <div class="max-w-screen-2xl mx-auto px-6 md:px-10 xl:px-16 2xl:px-24">
+            <div class="fade-up mb-12">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4 text-gradient">Experience</h2>
+                <p class="text-white/50 text-lg">My professional growth and learning path.</p>
+                <div class="h-1 w-20 bg-[#00ff9d] mt-4 rounded-full"></div>
+            </div>
 
-<script src="script.js"></script>
+            <div id="experience-container" class="grid grid-cols-1 xl:grid-cols-2 gap-8"></div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="py-24">
+        <div class="max-w-screen-2xl mx-auto px-6 md:px-10 xl:px-16 2xl:px-24">
+            <div class="fade-up mb-12">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4 text-gradient">Featured Projects</h2>
+                <p class="text-white/50 text-lg">A selection of my recent work and experiments.</p>
+                <div class="h-1 w-20 bg-[#00ff9d] mt-4 rounded-full"></div>
+            </div>
+
+            <div id="projects-container" class="grid md:grid-cols-3 gap-8"></div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS SECTION -->
+    <section class="py-24 bg-[#111117]/30">
+        <div class="max-w-screen-2xl mx-auto px-6 md:px-10 xl:px-16 2xl:px-24">
+            <div class="fade-up mb-12">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4 text-gradient">Certifications</h2>
+                <p class="text-white/50 text-lg">Validating my expertise through industry standards.</p>
+                <div class="h-1 w-20 bg-[#00ff9d] mt-4 rounded-full"></div>
+            </div>
+            <div id="cert-container" class="grid md:grid-cols-2 gap-6"></div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-24">
+        <div class="max-w-screen-2xl mx-auto px-6">
+            <div class="glass p-6 md:p-12 rounded-[30px] md:rounded-[40px] relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-[#00ff9d]/5 rounded-full blur-[80px]"></div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 relative z-10">
+                    <!-- left side -->
+                    <div class="fade-up">
+                        <h2 class="text-4xl md:text-5xl font-bold mb-4 text-gradient inline-block">Get in Touch</h2>
+                        <p class="text-white/50 text-lg mb-8">Let's discuss your next project or just say hi.</p>
+                        <div class="space-y-6">
+                            <a class=" mail-link flex items-center gap-4 p-4 glass rounded-2xl hover:border-[#00ff9d] transition-colors group">
+                                <div
+                                    class="w-12 h-12 bg-[#00ff9d]/10 rounded-xl flex items-center justify-center text-[#00ff9d] group-hover:bg-[#00ff9d] group-hover:text-[#0a0a0f] transition-all">
+                                    <i data-lucide="mail" class="w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-white/40 font-bold uppercase">Email Me</p>
+                                    <p class="font-medium user-email"></p>
+                                </div>
+                            </a>
+                            <div class="flex items-center gap-4 p-4 glass rounded-2xl group">
+                                <div
+                                    class="w-12 h-12 bg-blue-500/10 rounded-xl flex items-center justify-center text-blue-400">
+                                    <i data-lucide="phone" class="w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-white/40 font-bold uppercase">Call Me</p>
+                                    <p class="font-medium user-mobile"></p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 p-4 glass rounded-2xl group">
+                                <div
+                                    class="w-12 h-12 bg-purple-500/10 rounded-xl flex items-center justify-center text-purple-400">
+                                    <i data-lucide="map-pin" class="w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-white/40 font-bold uppercase">Location</p>
+                                    <p class="font-medium user-location"></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- form -->
+                    <form class="space-y-4 fade-up delay-1">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <input type="text" placeholder="Name"
+                                class="w-full px-6 py-4 bg-white/5 border border-white/10 rounded-2xl focus:border-[#00ff9d] outline-none transition-colors">
+                            <input type="email" placeholder="Email"
+                                class="w-full px-6 py-4 bg-white/5 border border-white/10 rounded-2xl focus:border-[#00ff9d] outline-none transition-colors">
+                        </div>
+                        <input type="text" placeholder="Subject"
+                            class="w-full px-6 py-4 bg-white/5 border border-white/10 rounded-2xl focus:border-[#00ff9d] outline-none transition-colors">
+                        <textarea placeholder="Message" rows="4"
+                            class="w-full px-6 py-4 bg-white/5 border border-white/10 rounded-2xl focus:border-[#00ff9d] outline-none transition-colors resize-none"></textarea>
+                        <button
+                            class="w-full py-4 bg-[#00ff9d] text-[#0a0a0f] rounded-2xl font-bold hover:scale-[1.02] transition-transform">Send
+                            Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-12 border-t border-white/5">
+        <div class="max-w-screen-2xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-2xl font-bold tracking-tighter">AM<span class="text-[#00ff9d]">.</span></div>
+            <p class="text-white/40 text-sm">&copy; 2025 Abhishek Mohite. All rights reserved.</p>
+            <div class="flex gap-6">
+                <a target="_blank" class="text-white/40 hover:text-[#00ff9d] transition-colors user-github"><i data-lucide="github"
+                        class="w-5 h-5"></i></a>
+                <a target="_blank"
+                    class="text-white/40 hover:text-[#00ff9d] transition-colors user-linkedin"><i data-lucide="linkedin"
+                        class="w-5 h-5"></i></a>
+                <a class="mail-link text-white/40 hover:text-[#00ff9d] transition-colors"><i
+                        data-lucide="mail" class="w-5 h-5"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Vanilla JS: navbar scroll, intersection observer, lucide icons -->
+    <script src="./script.js"></script>
+    <!-- tiny keyframe for navbar brand fade-in (not covered by observer) -->
+    <style>
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+                transform: translateX(-20px);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+    </style>
 </body>
+
 </html>
